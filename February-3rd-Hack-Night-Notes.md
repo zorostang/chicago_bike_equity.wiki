@@ -8,3 +8,5 @@ Goals for today's meeting:
 1. Github overview
 2. Create a strategy so next week we can start assigning tasks
 3. Onboard any new people
+
+Project Deadline: June 2nd, 2015
