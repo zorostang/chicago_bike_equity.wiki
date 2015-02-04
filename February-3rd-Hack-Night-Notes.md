@@ -16,8 +16,8 @@ The analysis group voted on what they want to show on the map. The goal is to pi
 
 * Median Income (Economic)
 * Mortality (Health)
-* % of Road Miles with Bike Lanes(Infrastructure) 
-* Divvy Stations per Thousand People (Infrastructure
+* % of Road Miles with Bike Lanes (Infrastructure) 
+* Divvy Stations per Thousand People (Infrastructure)
 
 Martin, Kulsum, and Nancy are working on the analysis for next week.
 
