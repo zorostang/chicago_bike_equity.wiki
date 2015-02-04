@@ -10,3 +10,16 @@
 
 ## Project Deadline: June 2nd, 2015
 Chicago Mayor's Bike Advisory Council meets on June 10th and we would like to present at that meeting.
+
+### Analysis Group
+The analysis group voted on what they want to show on the map. The goal is to pick three indicators to use on when we do our analysis: 
+
+Median Income (Economic)
+Mortality (Health)
+% of Road Miles with Bike Lanes(Infrastructure) 
+Divvy Stations per Thousand People (Infrastructure
+
+Martin, Kulsum, and Nancy are working on the analysis for net week.
+
+## Research Group
+Derek is going to look for health research on bike lanes. 
