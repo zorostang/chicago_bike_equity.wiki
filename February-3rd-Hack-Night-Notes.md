@@ -19,7 +19,7 @@ Mortality (Health)
 % of Road Miles with Bike Lanes(Infrastructure) 
 Divvy Stations per Thousand People (Infrastructure
 
-Martin, Kulsum, and Nancy are working on the analysis for net week.
+Martin, Kulsum, and Nancy are working on the analysis for next week.
 
 ## Research Group
 Derek is going to look for health research on bike lanes. 
