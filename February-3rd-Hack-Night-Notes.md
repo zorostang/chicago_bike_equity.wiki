@@ -21,5 +21,7 @@ The analysis group voted on what they want to show on the map. The goal is to pi
 
 Martin, Kulsum, and Nancy are working on the analysis for next week.
 
+(Update - Martin added some maps to dropbox under Dropbox\chicago_bike_equity\map_documents\SampleMaps of Divvy, bike racks, and route miles per ward and community area. These maps are rough and just for discussion.)
+ 
 ## Research Group
 Derek is going to look for health research on bike lanes. 
