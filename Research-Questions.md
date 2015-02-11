@@ -12,6 +12,9 @@ We selected because lots of negative health issues culminate in higher rates of 
 
 Are there fewer bike lanes in areas with higher mortality?
 
+Need to review data mentioned in this article:
+http://www.chicagomag.com/Chicago-Magazine/The-312/May-2012/The-Geography-of-Economic-Hardship-in-Chicago/
+
     3. Obesity (Health)
 
 We picked obesity because it is related to physical exercise like biking. 
