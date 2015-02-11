@@ -1,5 +1,5 @@
 Welcome to the chicago_bike_equity wiki!
 
 ## Notes from Hack Nights
-* [February 3](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-3,-2015)
-* [February 10](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-10,-2015)
+* [February 3, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-3,-2015)
+* [February 10, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-10,-2015)
