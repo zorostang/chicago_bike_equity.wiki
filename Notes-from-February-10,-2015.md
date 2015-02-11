@@ -10,7 +10,7 @@ Let’s do both.
 
 Steven talked about building a data infrastructure that will help our team build our tools. 
 
-Martin showcased his maps. There’s not a lot of science behind these maps. 
+Martin showcased his maps. These are quick and dirty drafts that we are using to get the ball rolling. 
 Martin: Emanuel’s 2015 infrastructure plan. Bike lanes, bike trails (copying Bloomingdale Trail to other neighborhoods). 
 
 Breaking out into our two groups:
