@@ -1,3 +1,5 @@
+What role can a new bicycle language play in achieving an equitable, diverse bicycle culture in Chicago?
+
 Yes, language is critically important in our work to communicate in a way which is perceived and feels like its inclusive, respectful, and thoughtful. Institutions and some decision-makers use language as a tool to keep marginalized voices from entering public discourse. The tactic insist a certain level of vocabulary to be worthy of consideration. We should take care not to fall into this trap ourselves. Everyone has a voice and there is no better voice for what's needed in a community than the voices of people who live in the community. High level vocabulary or not. There should be room in this work for both intellectual and emotional conversations. Thoughts??? 
 
 See this first for how Seattle used a new language to achieve progress...
