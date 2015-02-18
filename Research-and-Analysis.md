@@ -7,6 +7,8 @@ We have a list of potential indicators that will be shared on google docs and li
 
 In addition to John Amdor's paper on bicycle facilities and economic development, [here's](http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) a report by the League of American Bicyclists and the Alliance for Biking and Walking on the same topic.
 
+There's also a book called [*Bikenomics: How Bicycling Can Save the Economy*] (http://takingthelane.com/bikenomics/) by Elly Blue.
+
 # Biking and Violence-Reduction
 
 Even if there is little research specifically on biking and violent crime, [this report](http://www.preventioninstitute.org/component/jlibrary/article/id-359/127.html) from the Prevention Institute might provide some guidance on thinking about the many factors that contribute to violence in a community, and how biking might influence some of those dynamics.
