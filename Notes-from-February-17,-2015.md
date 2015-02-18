@@ -8,6 +8,7 @@
 <br> Needs: Divvy stations, well protected bike lanes
 <br> Need academic research to back up that this is a good place to spend money. 
 <br> Does tech team have the data that they need?
+<br> Census data (ACS) we want: Travel time to work, race, income, commute mode, zero car households, driver license, hh size, food stamp (snap), age, education status, (un)employment, poverty in last 12 mo, 
 
 * Coding group is working on a map. They are using a turf plugin in the browser that allows you to do mapping in your browser.
 
