@@ -7,6 +7,7 @@
 <br> City's argument is that there are equal number of bike lanes on N and S side. Not just about miles, also about connectivity, % people near bike lane (south bike lanes hard to get to), need to do more on S side than on N side to reach people. 
 <br> Needs: Divvy stations, well protected bike lanes
 <br> Need academic research to back up that this is a good place to spend money. 
+<br> Does tech team have the data that they need?
 
 * Coding group is working on a map. They are using a turf plugin in the browser that allows you to do mapping in your browser.
 
