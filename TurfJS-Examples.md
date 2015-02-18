@@ -1,4 +1,6 @@
-This example is profoundly silly.
+TurfJS is a JavaScript library that performs GIS (geographic information systems) functions in the web browser. Normally GIS functions are performed on a server in the cloud, or on a desktop computer (the pre-calculating method). 
+
+TurfJS can do all of that on the website visitor's own computer!
 
 # Count the Divvy Stations!
 
@@ -59,3 +61,5 @@ Overall it wasn't bad, though we might have to get adept at datatype conversions
     });
 
     </script>
+
+This example could also be used to count population in an area. 
