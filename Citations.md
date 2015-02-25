@@ -3,7 +3,7 @@ There are three focus areas.
 ## Economic impact
 * Bike lanes do X for local businesses
 
-Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trnews242.pdf)
+Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trnews242.pdf), [report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) by Advocacy Advance.
 
 Mary will review: Krizek, Kevin. "Setimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
 
