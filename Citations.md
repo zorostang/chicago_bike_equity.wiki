@@ -6,5 +6,5 @@ There are three focus areas.
 ## Health impact
 * Bike lanes do Y for community health
 
-## Infrastructure
-* Effects of having them. 
+## Transportation impact
+* Bike lanes increase ridership by XYZ.
