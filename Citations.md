@@ -7,6 +7,8 @@ Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trn
 
 Mary will review: Krizek, Kevin. "Setimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
 
+Richard Florida article: http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215
+
 [Krizek article] (http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 ## Health impact
