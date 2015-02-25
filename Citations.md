@@ -2,6 +2,7 @@ There are three focus areas.
 
 ## Economic impact
 * Bike lanes do X for local businesses
+* [Krizek article] (http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 Derek: 
 
