@@ -11,9 +11,11 @@ Mary will review: Krizek, Kevin. "Setimating the Economic Benefits of Bicycling 
 
 ## Health impact
 * Bike lanes do Y for community health
-** Potential publication for citations:
+
 * The health risks and benefits of cycling in urban environments compared with car use: health impact assessment study BMJ 2011; 343 doi: http://dx.doi.org/10.1136/bmj.d4521 (Published 04 August 2011)
-Cite this as: BMJ 2011;343:d4521
+Cite this as: BMJ 2011;343:d4521 "The health benefits of physical activity from cycling using the bicycle sharing scheme (Bicing) in Barcelona, Spain, were large compared with the risks from inhalation of air pollutants and road traffic incidents (benefit:risk ratio 77). Also, the potential reduction in carbon dioxide emissions from cycling instead of travel by car represented 0.9% of emissions from all types of motor vehicles in Barcelona in 2009."
+
+
 
 ## Transportation impact
 * Bike lanes increase ridership by XYZ.
