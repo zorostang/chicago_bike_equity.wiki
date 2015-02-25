@@ -21,5 +21,6 @@ Cite this as: BMJ 2011;343:d4521 "The health benefits of physical activity from 
 
 ## Transportation impact
 * Bike lanes increase ridership by XYZ.
+* Krizek, Barnes, and Thompson. 2009. "Analyzing the effect of bicycle facilities on commute mode share over time". J Urban Plann Dev, 135:66-73.
 
 Paul is working on this. 
