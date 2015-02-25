@@ -1,5 +1,3 @@
-# Citations
-
 There are three focus areas. 
 
 ## Economic impact
