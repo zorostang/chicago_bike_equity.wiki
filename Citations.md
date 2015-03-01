@@ -5,7 +5,7 @@ There are three focus areas.
 
 Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trnews242.pdf), [report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) by Advocacy Advance.
 
-Mary will review: Krizek, Kevin. "Setimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
+Mary will review: Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
 
 Richard Florida article: http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215
 
