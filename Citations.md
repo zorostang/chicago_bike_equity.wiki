@@ -9,6 +9,8 @@ Mary will review: Krizek, Kevin. "Setimating the Economic Benefits of Bicycling 
 
 Richard Florida article: http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215
 
+Florida talks about the creative class in this article and how bike lanes help attract the creative class to a place. I don't think it is useful for the argument we are trying to make. --MTK
+
 [Krizek article] (http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 ## Health impact
