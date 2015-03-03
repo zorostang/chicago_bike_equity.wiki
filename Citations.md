@@ -7,7 +7,7 @@ Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trn
 
 Mary: Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
 
-Krizek reviews two studies showing that countries and cities with less infrastructure benefit most from new bicycle infrastructure. A study by Buis (2000), shows big cost-benefit ratios in countries lacking infrastructure. A 2002 study in Norway by Saelensminde showed bigger cost-benefit ratios in cities with less infrastructure. See page 21 for table with more information and image below.
+Krizek reviews two studies showing that countries and cities with less infrastructure benefit most from new bicycle infrastructure. A study by Buis (2000), shows big cost-benefit ratios in countries lacking infrastructure. A 2002 study in Norway by Saelensminde showed bigger cost-benefit ratios in cities with less infrastructure. See page 21 of Krizek study for table with more information or image below.
 
 ![Cost-benefit ratios](http://i57.tinypic.com/149yzif.png)
 
