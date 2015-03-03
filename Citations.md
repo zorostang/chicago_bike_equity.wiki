@@ -11,6 +11,10 @@ Krizek reviews two studies showing that countries and cities with less infrastru
 
 ![Cost-benefit ratios](http://i57.tinypic.com/149yzif.png)
 
+Benefits of bicycle infrastructure are very hard to quantify, says Krizek. He does provide a list of benefits to the user (person cycling) and to the community of bicycle infrastructure.
+
+![Benefits to User and Community](http://i59.tinypic.com/2rorzna.png)
+
 Richard Florida article: http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215
 
 Florida talks about the creative class in this article and how bike lanes help attract the creative class to a place. I don't think it is useful for the argument we are trying to make. --MTK
