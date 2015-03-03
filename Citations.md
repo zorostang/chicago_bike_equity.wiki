@@ -11,7 +11,7 @@ Krizek reviews two studies showing that countries and cities with less infrastru
 
 ![Cost-benefit ratios](http://i57.tinypic.com/149yzif.png)
 
-Benefits of bicycle infrastructure are very hard to quantify, says Krizek. He does provide a list of benefits to the user (person cycling) and to the community of bicycle infrastructure.
+Benefits of bicycle infrastructure are very hard to quantify, says Krizek. He does provide a list of benefits to the user (person cycling) and to the community of bicycle infrastructure (page 27).
 
 ![Benefits to User and Community](http://i59.tinypic.com/2rorzna.png)
 
