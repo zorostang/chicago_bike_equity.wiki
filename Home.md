@@ -8,4 +8,5 @@ Welcome to the chicago_bike_equity wiki!
 * [March 3, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-3,-2015)
 
 ## Where we stand
+* Definitely check out the [README](https://github.com/zorostang/chicago_bike_equity)
 * [Citations](https://github.com/zorostang/chicago_bike_equity/wiki/Citations)
