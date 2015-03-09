@@ -3,7 +3,17 @@ There are three focus areas.
 ## Economic impact
 * Bike lanes do X for local businesses
 
-Derek: [Bikeways to Prosperity] (http://onlinepubs.trb.org/onlinepubs/trnews/trnews242.pdf), [report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) by Advocacy Advance.
+Derek: 
+
+**Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006). [Link to paper] (http://trid.trb.org/view.aspx?id=780908)**
+
+This study by researchers at North Carolina State University and the NCDOT estimates the economic impact of bicycle tourism resulting from a 55 mile coastal bikeway network in the northern Outer Banks region of North Carolina. NCDOT spent $6.7 million building this bikeway network, starting in 1987. 
+
+To estimate the economic impact of bike tourism in this region, the authors estimated three components of this impact: the annual total number of tourists visiting the region, the average amount of money spent by tourists visiting the region, and the proportion of tourists for whom bicycling was an important reason for the visit. In July 2003, they surveyed 392 tourists at area visitor centers and 143 tourists using the bikeways in order to estimate spending and the importance of bicycling to visitors. They obtained an estimate of 4 million annual visitors from the local Chamber of Commerce.
+
+Based on their survey, the authors conservatively estimated that for 1% of tourists, bicycling is a significant reason they visit the area. Using a model that estimates tax and multiplier effects of spending, the authors estimated that these bicycle tourists have a $60 million annual impact and support 1,407 jobs. Moreover, 17% of survey respondents reported some bicycling during their visit, and many indicated that bicycling influenced their decision to return to the area, so the full impact is likely greater than the estimated $60 million annually (which is already nine times the initial investment of $6.7 million).
+
+[Report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) by Advocacy Advance.
 
 Mary: Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
 
