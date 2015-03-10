@@ -35,7 +35,7 @@ This report, created by Advocacy Advance, a coalition between the League of Amer
 
 Mary: 
 
-**Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007".** [Link to Article](http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf
+**Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007".** [Link to Article](http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 Krizek reviews two studies showing that countries and cities with less infrastructure benefit most from new bicycle infrastructure. A study by Buis (2000), shows big cost-benefit ratios in countries lacking infrastructure. A 2002 study in Norway by Saelensminde showed bigger cost-benefit ratios in cities with less infrastructure. See page 21 of Krizek study for table with more information or image below.
 
@@ -45,7 +45,7 @@ Benefits of bicycle infrastructure are very hard to quantify, says Krizek. He do
 
 ![Benefits to User and Community](http://i59.tinypic.com/2rorzna.png)
 
-**Richard Florida article ([Link to Article](http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215))**
+**Richard Florida article.** [Link to Article](http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215)
 
 Florida talks about the creative class in this article and how bike lanes help attract the creative class to a place. I don't think it is useful for the argument we are trying to make. --MTK
 
