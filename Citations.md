@@ -1,3 +1,5 @@
+![Bike Corral](https://onedrive.live.com/redir?resid=D9A88954F66BA7D8!57631&authkey=!AKbkU-2o01erI9Q&v=3&ithint=photo%2cpng)
+
 There are three focus areas. 
 
 ## Economic impact
