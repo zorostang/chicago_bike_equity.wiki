@@ -1,8 +1,9 @@
-![Bike Corral](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOstw2KohQ3nFrQdQv-Zdy6LuLNuWIJ11dvmJ2wOIAlaHdmO5z)
-
 There are three focus areas. 
 
 ## Economic impact
+
+![Bike Corral](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOstw2KohQ3nFrQdQv-Zdy6LuLNuWIJ11dvmJ2wOIAlaHdmO5z)
+
 * Bike lanes do X for local businesses
 
 Derek: 
