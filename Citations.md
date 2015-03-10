@@ -22,7 +22,7 @@ In July 2003, they surveyed 392 tourists at area visitor centers and 143 tourist
 
 Based on their survey, the authors conservatively estimated that for 1% of tourists, bicycling is a significant reason they visit the area. Using a model that estimates tax and multiplier effects of spending, the authors estimated that these bicycle tourists have a $60 million annual impact and support 1,407 jobs. Moreover, 17% of survey respondents reported some bicycling during their visit, and many indicated that bicycling influenced their decision to return to the area, so the full impact is likely greater than the estimated $60 million annually (which is already nine times the initial investment of $6.7 million).
 
-**Flusche, Darren. Bicycling Means Business: The Economic Benefits of Bicycle Infrastructure. Advocacy Advance, 2012. http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf. [Link to Report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf)**
+**Flusche, Darren. Bicycling Means Business: The Economic Benefits of Bicycle Infrastructure. Advocacy Advance, 2012. ([Link to Report](http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf))**
 
 This report, created by Advocacy Advance, a coalition between the League of American Bicyclists and the Alliance for Biking and Walking, presents findings from a large number of regional studies on the various ways biking (and by extension, bike infrastructure) contributes to local and national economies. Here are some of the key arguments:
 
