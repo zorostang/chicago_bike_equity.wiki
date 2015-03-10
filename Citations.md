@@ -6,8 +6,6 @@ There are three focus areas.
 
 * Bike lanes do X for local businesses
 
-Derek: 
-
 **Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006).** [Link to paper](http://trid.trb.org/view.aspx?id=780908)
 
 This study by researchers at North Carolina State University and the NCDOT estimates the economic impact of bicycle tourism resulting from a 55 mile coastal bikeway network in the northern Outer Banks region of North Carolina. NCDOT spent $6.7 million building this bikeway network, starting in 1987. 
