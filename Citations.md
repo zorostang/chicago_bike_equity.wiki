@@ -8,7 +8,7 @@ There are three focus areas.
 
 Derek: 
 
-**Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006). [Link to paper](http://trid.trb.org/view.aspx?id=780908)**
+**Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006).** [Link to paper](http://trid.trb.org/view.aspx?id=780908)
 
 This study by researchers at North Carolina State University and the NCDOT estimates the economic impact of bicycle tourism resulting from a 55 mile coastal bikeway network in the northern Outer Banks region of North Carolina. NCDOT spent $6.7 million building this bikeway network, starting in 1987. 
 
@@ -22,7 +22,7 @@ In July 2003, they surveyed 392 tourists at area visitor centers and 143 tourist
 
 Based on their survey, the authors conservatively estimated that for 1% of tourists, bicycling is a significant reason they visit the area. Using a model that estimates tax and multiplier effects of spending, the authors estimated that these bicycle tourists have a $60 million annual impact and support 1,407 jobs. Moreover, 17% of survey respondents reported some bicycling during their visit, and many indicated that bicycling influenced their decision to return to the area, so the full impact is likely greater than the estimated $60 million annually (which is already nine times the initial investment of $6.7 million).
 
-**Flusche, Darren. Bicycling Means Business: The Economic Benefits of Bicycle Infrastructure. Advocacy Advance, 2012. ([Link to Report](http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf))**
+**Flusche, Darren. Bicycling Means Business: The Economic Benefits of Bicycle Infrastructure. Advocacy Advance, 2012.** [Link to Report](http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf)
 
 This report, created by Advocacy Advance, a coalition between the League of American Bicyclists and the Alliance for Biking and Walking, presents findings from a large number of regional studies on the various ways biking (and by extension, bike infrastructure) contributes to local and national economies. Here are some of the key arguments:
 
@@ -37,7 +37,7 @@ This report, created by Advocacy Advance, a coalition between the League of Amer
 
 Mary: 
 
-**Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007".** ([Link to Article](http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
+**Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007".** [Link to Article](http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf
 
 Krizek reviews two studies showing that countries and cities with less infrastructure benefit most from new bicycle infrastructure. A study by Buis (2000), shows big cost-benefit ratios in countries lacking infrastructure. A 2002 study in Norway by Saelensminde showed bigger cost-benefit ratios in cities with less infrastructure. See page 21 of Krizek study for table with more information or image below.
 
