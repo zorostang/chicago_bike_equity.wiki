@@ -2,7 +2,7 @@ There are three focus areas.
 
 ## Economic impact
 
-![Bike Corral](https://mwozqw.dm2304.livefilestore.com/y2pKusDaAfjwG3uDsy9gW8bXKd0WAXi4wElHm60qlHX4wLvg6aPLKLbxD_OR8p6NgqPL89nzyia1nXcD0l_XofFVNTccz-4M1EstYPZa065BOVdMZxQMep_OUz0tse4ZGq8FncImh3-OOA0kPYxdGXglw/bike_corrals.png?psid=1)
+![Bike Corral](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAIYdOT8WtaxLbQ4U9CLZMn8vz-GbWBTbpLF4N24P8IXhCeoRK)
 
 * Bike lanes do X for local businesses
 
