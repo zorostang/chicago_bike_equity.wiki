@@ -1,6 +1,4 @@
-<iframe src="https://onedrive.live.com/embed?cid=D9A88954F66BA7D8&resid=D9A88954F66BA7D8%2157631&authkey=AJAdeDMayWEIkpE" width="320" height="213" frameborder="0" scrolling="no"></iframe>
-
-![Bike Corral](https://onedrive.live.com/embed?cid=D9A88954F66BA7D8&resid=D9A88954F66BA7D8%2157631&authkey=AJAdeDMayWEIkpE)
+![Bike Corral](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOstw2KohQ3nFrQdQv-Zdy6LuLNuWIJ11dvmJ2wOIAlaHdmO5z)
 
 There are three focus areas. 
 
