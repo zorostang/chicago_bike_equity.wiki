@@ -2,13 +2,13 @@ There are three focus areas.
 
 ## Economic impact
 
-![Bike Corral](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAIYdOT8WtaxLbQ4U9CLZMn8vz-GbWBTbpLF4N24P8IXhCeoRK)
+![Bike Corral](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAIYdOT8WtaxLbQ4U9CLZMn8vz-GbWBTbpLF4N24P8IXhCeoRK) ![Another Bike Corral](http://i60.tinypic.com/dewnqc.png)
 
 * Bike lanes do X for local businesses
 
 Derek: 
 
-**Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006). [Link to paper] (http://trid.trb.org/view.aspx?id=780908)**
+**Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006). [Link to paper](http://trid.trb.org/view.aspx?id=780908)**
 
 This study by researchers at North Carolina State University and the NCDOT estimates the economic impact of bicycle tourism resulting from a 55 mile coastal bikeway network in the northern Outer Banks region of North Carolina. NCDOT spent $6.7 million building this bikeway network, starting in 1987. 
 
@@ -22,9 +22,22 @@ In July 2003, they surveyed 392 tourists at area visitor centers and 143 tourist
 
 Based on their survey, the authors conservatively estimated that for 1% of tourists, bicycling is a significant reason they visit the area. Using a model that estimates tax and multiplier effects of spending, the authors estimated that these bicycle tourists have a $60 million annual impact and support 1,407 jobs. Moreover, 17% of survey respondents reported some bicycling during their visit, and many indicated that bicycling influenced their decision to return to the area, so the full impact is likely greater than the estimated $60 million annually (which is already nine times the initial investment of $6.7 million).
 
-[Report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf) by Advocacy Advance.
+**Flusche, Darren. Bicycling Means Business: The Economic Benefits of Bicycle Infrastructure. Advocacy Advance, 2012. http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf. [Link to Report] (http://bikeleague.org/sites/default/files/Bicycling_and_the_Economy-Econ_Impact_Studies_web.pdf)**
 
-Mary: Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007". 
+This report, created by Advocacy Advance, a coalition between the League of American Bicyclists and the Alliance for Biking and Walking, presents findings from a large number of regional studies on the various ways biking (and by extension, bike infrastructure) contributes to local and national economies. Here are some of the key arguments:
+
+- *Bikers Spend More at Local Businesses.* Studies in Toronto and Portland found that people arriving at commercial areas by bike reported spending more per month than people arriving by any other mode of transport. A survey in Washington DC found that 83% of respondents would be at least somewhat more likely to patronize a business if it had a bikesharing station nearby. Local merchants almost always reported positive business impacts of new bike infrastructure, and demand from business-owners for "bike corrals", which can replace one car parking spot with parking for 12 bikes, has outstripped Portland's ability to build them (the city received 72 requests for bike corrals in 2011). One of the most compelling narratives was that of the revitalization of Broad Avenue in Memphis, which started with efforts to attract art-related businesses, but really caught on with the addition of bike lanes. The project has seen the creation of 16 new businesses and 29 property renovations (including 17 at blighted locations).
+- *Biking Improves Health and Reduces Healthcare Costs.* Individuals, companies, and the state all save money when people are healthier. In addition to saving on health insurance, employers lose less productivity to health problems. Wisconsin estimated that improved health from biking to replace short car trips in that state contributed to $409 million in savings.
+- *Bike Parking is Space- and Cost-Efficient.* Not only can you accommodate more customers with bike parking, but owners have stated that having a bunch of bikes parked in front of your business makes it appear more popular.
+- *Bikeable Communities Have Higher Real Estate Values.*
+- *Bike Tourism.* 60 million annual bike tourists spend $46.9 billion on meals, transportation, lodging, gifts, and entertainment. Spillover effects "could be as large as $133 billion, supporting 1.1 million jobs and generating $17.7 billion in federal, state, and local taxes" (3). Organized bike rides generate similar economic impacts. Researchers in Iowa estimated that the RAGBRAI ride generated about $25 million of direct and indirect spending in 2008.
+- *Biking Saves People Money on Transportation, Allowing Them to Spend it More Productively.*
+- *Bike Manufacturing and Retail.* Bike manufacturing is a $6 billion national industry, and there are 16,000 retail bike shops in the US, employing 70,000 workers.
+
+
+Mary: 
+
+**Krizek, Kevin. "Estimating the Economic Benefits of Bicycling and Bicycle Facilites, 2007".** ([Link to Article](http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 Krizek reviews two studies showing that countries and cities with less infrastructure benefit most from new bicycle infrastructure. A study by Buis (2000), shows big cost-benefit ratios in countries lacking infrastructure. A 2002 study in Norway by Saelensminde showed bigger cost-benefit ratios in cities with less infrastructure. See page 21 of Krizek study for table with more information or image below.
 
@@ -34,11 +47,10 @@ Benefits of bicycle infrastructure are very hard to quantify, says Krizek. He do
 
 ![Benefits to User and Community](http://i59.tinypic.com/2rorzna.png)
 
-Richard Florida article: http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215
+**Richard Florida article ([Link to Article](http://www.nydailynews.com/opinion/bike-lane-critics-wrong-new-york-cyclists-article-1.456215))**
 
 Florida talks about the creative class in this article and how bike lanes help attract the creative class to a place. I don't think it is useful for the argument we are trying to make. --MTK
 
-[Krizek article] (http://www.peoplepoweredmovement.org/site/images/uploads/Economic_Benefits_of_Bicycling_and_Bicycle_Facilities.pdf)
 
 ## Health impact
 * Bike lanes do Y for community health
