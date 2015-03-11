@@ -1,6 +1,7 @@
 Welcome to the chicago_bike_equity wiki!
 
-## Notes from Hack Nights (Tuesdays at Braintree)
+## Notes from Hack Nights
+The Transportation breakout group meets during Open Gov Hack Night on Tuesdays at Braintree in the Merchandise Mart. 
 * [February 3, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-3,-2015)
 * [February 10, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-10,-2015)
 * [February 17, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-17,-2015)
