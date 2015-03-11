@@ -12,3 +12,6 @@ The Transportation breakout group meets during Open Gov Hack Night on Tuesdays a
 ## Where we stand
 * Definitely check out the [README](https://github.com/zorostang/chicago_bike_equity)
 * [Citations](https://github.com/zorostang/chicago_bike_equity/wiki/Citations)
+
+## Research areas
+1. Mary can you list these with just some keywords?
