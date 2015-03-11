@@ -19,3 +19,17 @@ Could we construct a composite index that combines economic, health, and perhaps
 The presentation tonight was from Design For America, which highlighted their six-step design process. Someone asked what the most underused step was; the answer was "Immerse" and Derek Eder took that to suggest that our group on a bike ride. Well, there's a [Slow Roll Chicago bike ride on Saturday, April 4](http://slowrollchicago.org/post/112320950429/slow-roll-chicago-2015-season-kick-off-saturday). 
 
 * "Go Bronzeville"
+
+## Coding
+We continued our work in Turf. [I wrote a blog post](http://www.stevencanplan.com/2015/03/use-turf-to-perform-gis-functions-in-a-web-browser/) describing the three GIS functions our map currently has. 
+
+* Sufyan sped up some parts of our website by moving JavaScript to be loaded after HTML.
+* Robert helped some people fix their "git" problems
+* Tristan?
+* Guillermo and Steven created a function that counts the number of Grocery Stores that have a Divvy station nearby. We are looking for ideas on the best way to present this kind of information to the user. It could also be expanded to allow the user to change the search distance (currently 0.25 miles). 
+
+## New members
+* Ilana, design research??
+* Megan, quality assurance engineer
+* Jason, medical student at Northwestern
+* Quentin, analyst 
