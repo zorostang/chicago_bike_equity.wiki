@@ -17,4 +17,4 @@ The new infrastructure was well-used by local adults, and this was sustained ove
 
 Prev Chronic Dis. 2013 Aug 15;10:E138. doi: 10.5888/pcd10.120274.
 Bringing bike share to a low-income community: lessons learned through community engagement, Minneapolis, Minnesota, 2011.INTERPRETATION:
-Results show that the first season of the expansion was moderately successful in improving outreach efforts and adapting bike share to meet the needs of low-income populations. However, environmental change without adequate, ongoing community engagement may not be sufficient to result in behavior change.
+Results show that the first season of the expansion was moderately successful in improving outreach efforts and adapting bike share to meet the needs of low-income populations. However, environmental change without adequate, ongoing community engagement may not be sufficient to result in behavior change. http://www.ncbi.nlm.nih.gov/pubmed/23948339
