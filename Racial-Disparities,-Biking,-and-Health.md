@@ -2,3 +2,6 @@ http://www.usatoday.com/story/news/nation/2014/03/02/biking-equity/5637077/ ("Bu
 
 Also has information on The New Opportunities for Bicycle and Pedestrian Infrastructure Financing Act of 2014, which was supposed to have funds allocated specifically for low income communities. 
 
+http://www.citylab.com/commute/2014/07/how-low-income-commuters-view-cycling/374390/ (How Low Income Commuters View Cycling)
+Cycling barriers included poor road safety, poor or lacking infrastructure (e.g. bike lanes, racks, or storage), distance, and physical exertion. In 2013, respondents reported more than 30 barriers to cycling or walking. Physical safety (32.6 percent), distance (30 percent) and comfort/cold/sweating (25.4 percent) were the most common objections. Other barriers included the difficulty of carrying bulky items, work attire, not knowing how to ride, theft risk, poor health or disability, the slower speed, "laziness," and a lack of desire. One respondent said, simply, "I just want a car."
+
