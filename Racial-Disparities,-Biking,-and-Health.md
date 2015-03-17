@@ -11,6 +11,6 @@ http://www.ncbi.nlm.nih.gov/pubmed/25033133
 
 Prev Med. 2013 Nov;57(5):518-24. doi: 10.1016/j.ypmed.2013.07.007. Epub 2013 Jul 13.
 Who uses new walking and cycling infrastructure and how? Longitudinal results from the UK iConnect study.
-Goodman A1, Sahlqvist S, Ogilvie D; iConnect consortium.
+Goodman A1, Sahlqvist S, Ogilvie D; iConnect consortium. http://www.ncbi.nlm.nih.gov/pubmed/23859933
 CONCLUSIONS:
 The new infrastructure was well-used by local adults, and this was sustained over two years. Thus far, however, the infrastructure may primarily have attracted existing walkers and cyclists, and may have catered more to the socio-economically advantaged. This may limit its impacts on population health and health equity.
