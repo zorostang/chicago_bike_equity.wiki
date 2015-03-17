@@ -5,3 +5,12 @@ Also has information on The New Opportunities for Bicycle and Pedestrian Infrast
 http://www.citylab.com/commute/2014/07/how-low-income-commuters-view-cycling/374390/ (How Low Income Commuters View Cycling)
 Cycling barriers included poor road safety, poor or lacking infrastructure (e.g. bike lanes, racks, or storage), distance, and physical exertion. In 2013, respondents reported more than 30 barriers to cycling or walking. Physical safety (32.6 percent), distance (30 percent) and comfort/cold/sweating (25.4 percent) were the most common objections. Other barriers included the difficulty of carrying bulky items, work attire, not knowing how to ride, theft risk, poor health or disability, the slower speed, "laziness," and a lack of desire. One respondent said, simply, "I just want a car."
 
+New walking and cycling routes and increased physical activity: one- and 2-year findings from the UK iConnect Study.
+Goodman A1, Sahlqvist S, Ogilvie D; iConnect Consortium.
+http://www.ncbi.nlm.nih.gov/pubmed/25033133
+
+Prev Med. 2013 Nov;57(5):518-24. doi: 10.1016/j.ypmed.2013.07.007. Epub 2013 Jul 13.
+Who uses new walking and cycling infrastructure and how? Longitudinal results from the UK iConnect study.
+Goodman A1, Sahlqvist S, Ogilvie D; iConnect consortium.
+CONCLUSIONS:
+The new infrastructure was well-used by local adults, and this was sustained over two years. Thus far, however, the infrastructure may primarily have attracted existing walkers and cyclists, and may have catered more to the socio-economically advantaged. This may limit its impacts on population health and health equity.
