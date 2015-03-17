@@ -27,3 +27,5 @@ http://journalistsresource.org/studies/environment/transportation/covering-bicyc
 http://www.cmap.illinois.gov/mobility/explore#/topic/transit/access-to-transit
 Includes index of transit access and bike level of service. 
 
+**South Side Health project**
+One source of data on health resources and other assets in South Side Chicago communities is the [South Side Health project](http://southsidehealth.org/).
