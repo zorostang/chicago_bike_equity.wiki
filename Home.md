@@ -14,7 +14,7 @@ The Transportation breakout group meets during Open Gov Hack Night on Tuesdays a
 * [Citations](https://github.com/zorostang/chicago_bike_equity/wiki/Citations)
 
 ## Research areas
-*Economic Impact of Bike Lanes
-*Effect of Bike Lanes on Ridership
-*Health Impacts of Bike Lanes
+* Economic Impact of Bike Lanes
+* Effect of Bike Lanes on Ridership
+* Health Impacts of Bike Lanes
 
