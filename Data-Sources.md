@@ -1,0 +1,1 @@
+One source of data on health resources and other assets in South Side Chicago communities is the [South Side Health project](http://southsidehealth.org/).
