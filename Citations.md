@@ -58,7 +58,7 @@ Cite this as: BMJ 2011;343:d4521 "The health benefits of physical activity from 
 
 **Aarts, M. J., De Vries, S. I., Van Oers, H. A., & Schuit, A. J. (2012). Outdoor play among children in relation to neighborhood characteristics: a cross-sectional neighborhood observation study. Int J Behav Nutr Phys Act, 9(1), 98.**
 
-
+This study uses a questionnaire distributed to 3,651 parents of 4-12 year olds in the Netherlands, along with observation in 33 neighborhoods, to identify and measure the correlates of outdoor play among these children. Surprisingly, "formal play areas" (e.g. playgrounds) were not positively related to outdoor play
 
 ## Transportation impact
 * Bike lanes increase ridership by XYZ.
