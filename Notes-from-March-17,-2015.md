@@ -1,8 +1,3 @@
-# New people
-* Claire Micklin, interaction designer, co-creator of My Building Doesn't Recycle
-* Robert, avid, all-weather bicyclist
-* Zack
-
 # Combined meeting
 If you put bike lanes in, what is the impact?
 
@@ -22,3 +17,8 @@ Coding group will continue working on the map (Robert and Eric on Census tracts,
 
 ### Two weeks
 Research group will present these to Coding group to adopt. 
+
+# New people
+* Claire Micklin, interaction designer, co-creator of My Building Doesn't Recycle
+* Robert, avid, all-weather bicyclist
+* Zack
