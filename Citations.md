@@ -56,6 +56,8 @@ Florida talks about the creative class in this article and how bike lanes help a
 * The health risks and benefits of cycling in urban environments compared with car use: health impact assessment study BMJ 2011; 343 doi: http://dx.doi.org/10.1136/bmj.d4521 (Published 04 August 2011)
 Cite this as: BMJ 2011;343:d4521 "The health benefits of physical activity from cycling using the bicycle sharing scheme (Bicing) in Barcelona, Spain, were large compared with the risks from inhalation of air pollutants and road traffic incidents (benefit:risk ratio 77). Also, the potential reduction in carbon dioxide emissions from cycling instead of travel by car represented 0.9% of emissions from all types of motor vehicles in Barcelona in 2009."
 
+**Aarts, M. J., De Vries, S. I., Van Oers, H. A., & Schuit, A. J. (2012). Outdoor play among children in relation to neighborhood characteristics: a cross-sectional neighborhood observation study. Int J Behav Nutr Phys Act, 9(1), 98.**
+
 
 
 ## Transportation impact
