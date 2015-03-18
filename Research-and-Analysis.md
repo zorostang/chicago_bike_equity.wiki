@@ -20,7 +20,7 @@ Interviews with organizers, planners, leaders and activists in communities of co
 
 https://www.dropbox.com/s/l2wxv9pz9utrien/EquityReport2015.pdf?dl=0
 
-The New Movement: Bike Equity Today
+# The New Movement: Bike Equity Today
 (Report from the League of American Bicyclists)
 http://bikeleague.org/sites/default/files/The_New_Movement_Report_Web.pdf
 
