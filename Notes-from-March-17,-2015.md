@@ -12,6 +12,7 @@ Finished three Turf.js functions last week. Going to enhance a couple Turf funct
 Oboi: What does our June MBAC presentation look like?
 
 Research group will figure out which information should be mapped, choosing two indicator (e.g. obesity rates) from each of the two outcomes (health, economics – infrastructure has eliminated). Each indicator should have 1-3 citations supporting its inclusion (evidence that this indicator leads to that outcome).
+[Steven, Derek, and Mary set this part of the agenda.]
 
 Coding group will continue working on the map (Robert and Eric on Census tracts, Gino and Guillermo on the sidebar, Tristan on the jobs access). 
 
