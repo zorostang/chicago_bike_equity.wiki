@@ -6,6 +6,14 @@ There are three focus areas.
 
 * Bike lanes do X for local businesses
 
+**NYCDOT, 2012. "Measuring the Street: New Metrics for 21st Century Streets."** [Link to report.](http://www.nyc.gov/html/dot/downloads/pdf/2012-10-measuring-the-street.pdf)
+
+This report highlights findings from the New York City Department of Transportation's assessment of their own infrastructure projects. Some of the most striking findings:
+
+- *Bike lanes boost retail sales.* After installation of a protected bike lane on 9th Avenue, the area along the new bike lane saw a 49% increase in retail sales, compared to only a 3% increase in retail sales in the borough as a whole over the same period.
+- *Bike lanes attract businesses.* After installation of a protected bike lane in the Union Square North area of Manhattan, that area achieved a 49% reduction in commercial vacancies, compared to an increase of 5% in commercial vacancies in the borough as a whole over the same period.
+
+
 **Lawrie, Judson J., Thomas P. Norman, Mary Meletiou, and Sarah W. O’Brien. “Research Pays Off: Bikeways to Prosperity: Assessing the Economic Impact of Bicycle Facilities.” Trans Res News, no. 242 (2006).** [Link to paper](http://trid.trb.org/view.aspx?id=780908)
 
 This study by researchers at North Carolina State University and the NCDOT estimates the economic impact of bicycle tourism resulting from a 55 mile coastal bikeway network in the northern Outer Banks region of North Carolina. NCDOT spent $6.7 million building this bikeway network, starting in 1987. 
