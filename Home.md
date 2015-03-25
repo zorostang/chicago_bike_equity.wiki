@@ -1,4 +1,4 @@
-Welcome to the chicago_bike_equity wiki!
+We are Slow Roll Chicago and we're creating an app that 
 
 ## Notes from Hack Nights
 The Transportation breakout group meets during Open Gov Hack Night on Tuesdays at Braintree in the Merchandise Mart. 
@@ -9,6 +9,7 @@ The Transportation breakout group meets during Open Gov Hack Night on Tuesdays a
 * [March 3, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-3,-2015)
 * [March 10, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-10,-2015)
 * [March 17, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-17,-2015)
+* [March 24, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-24,-2015)
 
 ## Where we stand
 * Definitely check out the [README](https://github.com/zorostang/chicago_bike_equity)
