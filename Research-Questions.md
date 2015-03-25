@@ -12,6 +12,8 @@ We selected because lots of negative health issues culminate in higher rates of 
 
 Are there fewer bike lanes in areas with higher mortality?
 
+I think maybe we should map either bike fatalities or injuries as our health indicator because it is the most closed tied to biking and health. We could also just talk about increase in ridership from bike lanes because an increase indicates that more people exercising when they use a bike lane. For this, I guess we would make current ridership. --MTK
+
 Need to review data mentioned in this article:
 http://www.chicagomag.com/Chicago-Magazine/The-312/May-2012/The-Geography-of-Economic-Hardship-in-Chicago/
 
