@@ -8,6 +8,7 @@ The Transportation breakout group meets during Open Gov Hack Night on Tuesdays a
 * [February 24, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-February-24,-2015)
 * [March 3, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-3,-2015)
 * [March 10, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-10,-2015)
+* [March 17, 2015](https://github.com/zorostang/chicago_bike_equity/wiki/Notes-from-March-17,-2015)
 
 ## Where we stand
 * Definitely check out the [README](https://github.com/zorostang/chicago_bike_equity)
@@ -17,4 +18,3 @@ The Transportation breakout group meets during Open Gov Hack Night on Tuesdays a
 * Economic Impact of Bike Lanes
 * Effect of Bike Lanes on Ridership
 * Health Impacts of Bike Lanes
-
