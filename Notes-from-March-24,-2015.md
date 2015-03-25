@@ -1,6 +1,4 @@
-# March 24, 2015
-
-## Combined
+# Combined
 (Steven wasn't here for this.)
 
 ## Research
@@ -8,3 +6,6 @@ Working to figure out what to tell the Coding group next week on what they shoul
 
 ## Coding
 Worked through some issues. 
+
+# Other notes
+Put anything else here. 
