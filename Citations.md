@@ -110,3 +110,8 @@ _--MTK_
 
 Need to review data mentioned in this article:
 http://www.chicagomag.com/Chicago-Magazine/The-312/May-2012/The-Geography-of-Economic-Hardship-in-Chicago/
+
+Evaluating the Safety Effects of Bicycle Lanes in New York City
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483943/
+
+Results: Installation of bicycle lanes did not lead to an increase in crashes in this study, despite the probable increase in the number of bicyclists. The most likely explanations for the lack of increase in crashes are reduced vehicular speeds and fewer conflicts between vehicles and bicyclists after installation of these lanes.
