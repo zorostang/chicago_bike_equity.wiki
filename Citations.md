@@ -107,3 +107,6 @@ _The minority fatality rate might be a good one for us. Here where the data came
 _In fact, according to 2001 data from the Centers for Disease Control and Prevention, compared to white bicyclists, the fatality rate was 23% higher for Hispanic and 30% higher for African-American riders._
 
 _--MTK_
+
+Need to review data mentioned in this article:
+http://www.chicagomag.com/Chicago-Magazine/The-312/May-2012/The-Geography-of-Economic-Hardship-in-Chicago/
