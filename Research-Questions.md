@@ -18,10 +18,6 @@ I think maybe we should map either bike fatalities or injuries as our health ind
 
 CDC data shows that fatality rates for Hispanic cyclists (23%) and African-American cyclists (30%) was higher than for white cyclists (The New Majority: Pedaling Towards Equity, League of American Bicyclists and Sierra Club, 2013).
 
-
-Need to review data mentioned in this article:
-http://www.chicagomag.com/Chicago-Magazine/The-312/May-2012/The-Geography-of-Economic-Hardship-in-Chicago/
-
     3. Obesity (Health)
 
 We picked obesity because it is related to physical exercise like biking. 
