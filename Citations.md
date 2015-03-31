@@ -115,3 +115,5 @@ Evaluating the Safety Effects of Bicycle Lanes in New York City
 http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483943/
 
 Results: Installation of bicycle lanes did not lead to an increase in crashes in this study, despite the probable increase in the number of bicyclists. The most likely explanations for the lack of increase in crashes are reduced vehicular speeds and fewer conflicts between vehicles and bicyclists after installation of these lanes.
+
+Collection of stats on bike safety + lanes: http://www.peopleforbikes.org/statistics/category/safety-statistics
