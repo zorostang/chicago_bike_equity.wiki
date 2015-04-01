@@ -20,8 +20,8 @@ Bicycling can help lower a person’s blood pressure and help prevent other chro
 
 ### Outcomes of Bike Infrastructure
 
-Economic Impacts
-By Derek
+Economic Impacts<BR>
+by Derek
 
 There are a variety of arguments as to why biking and bike infrastructure might have a positive economic impact on an area. Some of these, such as the economic impact of bike tourism and of bike manufacturing as an industry, are not very relevant to the context on which we are focusing, which I understand to be lower- and middle-income neighborhoods in Chicago. The most relevant economic arguments in this context are those that claim a positive connection between biking or bike infrastructure and local business growth, and those that emphasize the personal cost-savings attained from biking for transportation, especially compared to the costs of owning and operating a car.
 
@@ -39,7 +39,7 @@ Since biking is a cost-effective mode of transportation, we should try to make b
 
 I've attached a spreadsheet containing unemployment, median income, and poverty rate by Census tract. These data come from the American Community Survey 2013 5-year estimates. [what is the best way to upload this? --Mary]
 
-Health Impacts
+Health Impacts<BR>
 by Mary
 
 I recommend mapping number of bicycle injuries because we know that bike lanes will reduce injuries (Steven has this data). I also recommend mapping hypertension (or high blood pressure) rates because bicycling can help lower a person’s blood pressure (and help prevent other chronic diseases like diabetes). Another option would be to map obesity rates, but we would need to be sensitive in our handling of it. 
