@@ -1,33 +1,28 @@
-The analysis group voted on what they want to show on the map. The goal is to pick three indicators to use on when we do our analysis:
+## Selected Indicators
+
+The research group selected health and economic indicators for the coding group to map:
 
     1. Median Income (Economic)
 
-    2a. Mortality (Health)
+This shows ability to pay for transportation costs and gives a general economic picture of an area.
 
-We selected because lots of negative health issues culminate in higher rates of mortality.
+   2. Active issued business licenses
 
-Are there fewer bike lanes in areas with higher mortality?
+This shows economic activity of an area. Research shows that business activity increases in areas that have bike lanes (a correlation). 
 
-I think maybe we should map either bike fatalities or injuries as our health indicator because it is the most closed tied to biking and health. We could also just talk about increase in ridership from bike lanes because an increase indicates that more people exercising when they use a bike lane. For this, I guess we would make current ridership. --MTK
+   3. Injury Rates for cyclists (Health)
 
-    2b. Injury Rates for cyclists
+Bike lanes make cycling safer and will reduce injuries. We need to normalize the data because injuries increase where there are more riders. 
 
-CDC data shows that fatality rates for Hispanic cyclists (23%) and African-American cyclists (30%) was higher than for white cyclists (The New Majority: Pedaling Towards Equity, League of American Bicyclists and Sierra Club, 2013).
+    4. Hypertension/High Blood Pressure (Health)
 
-    3. Obesity (Health)
+Bicycling can help lower a person’s blood pressure and help prevent other chronic diseases like hypertension.
 
-We picked obesity because it is related to physical exercise like biking. 
+## Outcomes of Bike Infrastructure
 
-Are there fewer bike lanes in areas with higher obesity?
+Economic Outcomes of Bike Infrastructure
 
-    4. % of Road Miles with Bike Lanes (Infrastructure)
 
-We wanted to look at bike lanes because it's a good way to see what the infrastructure for bikes looks like in a neighborhood.
 
-Which areas of the city have more bike lanes? Less?
+ 
 
-    5. Divvy Stations per Thousand People (Infrastructure)
-
-Divvy Stations will show us where bike infrastructure exists in the city.
-
-Which areas of the city have more divvy stations? Less?
