@@ -6,7 +6,7 @@ The research group selected health and economic indicators for the coding group 
 
 This shows ability to pay for transportation costs and gives a general economic picture of an area.
 
-    2. Active issued business licenses
+    2. Active issued business licenses (Economic)
 
 This shows economic activity of an area. Research shows that business activity increases in areas that have bike lanes (a correlation). 
 
