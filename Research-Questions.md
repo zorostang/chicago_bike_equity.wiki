@@ -2,10 +2,6 @@ The analysis group voted on what they want to show on the map. The goal is to pi
 
     1. Median Income (Economic)
 
-We discussed unemployment, race and other indicators but we thought median income would way to show poverty. We expect to get this data from the Census. 
-
-Do areas with lower income have less bike lanes? Is there a correlation?
-
     2a. Mortality (Health)
 
 We selected because lots of negative health issues culminate in higher rates of mortality.
