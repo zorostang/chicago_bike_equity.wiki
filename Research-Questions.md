@@ -1,6 +1,6 @@
 ### Selected Indicators
 
-The research group selected health and economic indicators for the coding group to map:
+The research group selected health and economic indicators for the coding group to map. These are the primary goals (we discussed additional indicators, but only to be done after primary):
 
     1. Median Income (Economic)
 
